@@ -219,7 +219,7 @@ export const fr = {
           'Cloud Storage',
         ],
         descriptionHtml:
-          "Plateforme de résultats rapportés par les patients (ePRO) développée pour l'essai clinique ImmunoSABR. Cette PWA mobile-first permettait aux patients de signaler leurs symptômes entre deux visites, offrait aux cliniciens un tableau de bord sécurisé et générait des rapports PDF pour les équipes de soins, avec authentification et notifications.",
+          "Plateforme de résultats rapportés par les patients (ePRO) développée pour l'essai clinique ImmunoSABR. Cette PWA mobile-first était conçue pour aider les patients à signaler leurs symptômes entre deux visites, offrir aux cliniciens un tableau de bord sécurisé et générer des rapports PDF pour les équipes de soins, avec authentification et notifications.",
         image: 'immuno',
         isEven: false,
         featured: true,

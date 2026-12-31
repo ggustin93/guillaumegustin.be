@@ -216,7 +216,7 @@ export const en = {
           'Cloud Storage',
         ],
         descriptionHtml:
-          'An electronic patient-reported outcomes (ePRO) platform developed for the ImmunoSABR clinical trial. The mobile-first PWA helped patients report symptoms between visits, gave clinicians a secure dashboard, and generated PDF reports for care teams, with authentication and notifications.',
+          'An electronic patient-reported outcomes (ePRO) platform developed for the ImmunoSABR clinical trial. The mobile-first PWA was designed to help patients report symptoms between visits, give clinicians a secure dashboard, and generate PDF reports for care teams, with authentication and notifications.',
         image: 'immuno',
         isEven: false,
         featured: true,
