@@ -242,7 +242,7 @@ export const en = {
         title: 'Pwablo',
         stack: ['Astro', 'Eco-design (GR491)', 'n8n', 'AI', 'Figma'],
         descriptionHtml:
-          '<a href="https://www.pwablo.be/" target="_blank" rel="noopener noreferrer">Pwablo</a> is the responsible-digital studio I run for mission-driven organisations: universities, healthcare teams, non-profits, and public-interest projects. Its work spans web and mobile apps, eco-designed websites (GR491), automation and AI workflows with n8n, and workshops on the environmental footprint of digital services.',
+          '<a href="https://www.pwablo.be/" target="_blank" rel="noopener noreferrer">Pwablo</a> is the responsible-digital studio I run as a complementary activity, for mission-driven organisations: universities, healthcare teams, non-profits, and public-interest projects. Its work spans web and mobile apps, eco-designed websites (GR491), automation and AI workflows with n8n, and workshops on the environmental footprint of digital services.',
         image: 'pwablo',
         isEven: true,
       },

@@ -245,7 +245,7 @@ export const fr = {
         title: 'Pwablo',
         stack: ['Astro', 'Éco-conception (GR491)', 'n8n', 'IA', 'Figma'],
         descriptionHtml:
-          "<a href=\"https://www.pwablo.be/\" target=\"_blank\" rel=\"noopener noreferrer\">Pwablo</a> est le studio numérique responsable que je pilote pour des organisations à impact : universités, équipes de santé, associations et projets d'intérêt public. Ses missions couvrent les applications web et mobiles, les sites en écoconception (GR491), l'automatisation et les flux IA avec n8n, ainsi que les ateliers sur l'empreinte environnementale des services numériques.",
+          "<a href=\"https://www.pwablo.be/\" target=\"_blank\" rel=\"noopener noreferrer\">Pwablo</a> est le studio numérique responsable que je pilote en activité complémentaire, pour des organisations à impact : universités, équipes de santé, associations et projets d'intérêt public. Ses missions couvrent les applications web et mobiles, les sites en écoconception (GR491), l'automatisation et les flux IA avec n8n, ainsi que les ateliers sur l'empreinte environnementale des services numériques.",
         image: 'pwablo',
         isEven: true,
       },
