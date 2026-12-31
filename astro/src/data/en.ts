@@ -108,19 +108,19 @@ export const en = {
       {
         title: 'Functional Analyst & Software Engineer',
         company: 'Gate 16 · Brussels Mobility',
-        duration: 'Oct 2025 - Current',
+        duration: 'Sep 2025 - Current',
         logo: 'bm',
       },
       {
         title: 'Research Software Engineer',
         company: 'Vrije Universiteit Brussel · Ghostly+',
-        duration: '2025 - 2026',
+        duration: 'May 2025 - Sep 2025',
         logo: 'vub',
       },
       {
         title: 'Founder & Web Designer',
         company: 'Pwablo | Sustainable Web Agency',
-        duration: 'Jan 2022 - Current',
+        duration: 'Jan 2021 - Current',
         logo: 'pwablo',
       },
       {

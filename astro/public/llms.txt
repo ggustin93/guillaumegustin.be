@@ -17,14 +17,14 @@ He runs Pwablo (https://pwablo.be), a sustainable web studio.
 
 ## Current role
 
-- Functional Analyst & Software Engineer at Gate 16 (October 2025–present) — GIS web
+- Functional Analyst & Software Engineer at Gate 16 (September 2025–present) — GIS web
   solutions for Brussels Mobility; R&D on RAG systems and agentic AI.
 
 ## Background
 
-- Research Software Engineer, Vrije Universiteit Brussel (2025–2026) — analytics dashboard
+- Research Software Engineer, Vrije Universiteit Brussel (May–September 2025) — analytics dashboard
   for the Ghostly rehabilitation study.
-- Founder & Web Designer, Pwablo (2022–present) — sustainable web agency.
+- Founder & Web Designer, Pwablo (2021–present) — sustainable web agency.
 - Digital Transformation Advisor, BRUXEO (2022–2024) — supporting non-profits.
 - Co-founder & Lead Developer, MedC2 / The Medical Cloud Company (2019–2021) — ePRO
   platforms and patient decision aids for cancer care; later acquired by Comunicare.
