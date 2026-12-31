@@ -7,7 +7,7 @@
 
 Guillaume Gustin is an IT business analyst and software engineer based in Brussels,
 Belgium. He began in biomedical engineering at UCLouvain, where software became a way
-to make health systems more useful to people. Over 10 years in ICT, he has built
+to make health systems more useful to people. In ICT since 2016, he has built
 patient-monitoring tools, co-founded the medtech startup MedC2, supported non-profits
 through digital transformation, and contributed to public-sector platforms. He focuses
 on functional analysis, product discovery and solution design, with a growing emphasis
@@ -17,17 +17,18 @@ He runs Pwablo (https://pwablo.be), a sustainable web studio.
 
 ## Current role
 
-- Functional Analyst & Software Engineer at Gate 16 (September 2025–present) — GIS web
-  solutions for Brussels Mobility; R&D on RAG systems and agentic AI.
+- IT Business Analyst & Software Engineer at Gate-16 (September 2025–present) — first on
+  OSIRIS, the Brussels region's worksite-coordination platform, then on Metropolis, an
+  online permit-booking platform for public space; also deepening responsible AI engineering.
 
 ## Background
 
 - Research Software Engineer, Vrije Universiteit Brussel (May–September 2025) — analytics dashboard
   for the Ghostly rehabilitation study.
-- Founder & Web Designer, Pwablo (2021–present) — sustainable web agency.
-- Digital Transformation Advisor, BRUXEO (2022–2024) — supporting non-profits.
-- Co-founder & Lead Developer, MedC2 / The Medical Cloud Company (2019–2021) — ePRO
-  platforms and patient decision aids for cancer care; later acquired by Comunicare.
+- Founder & Consultant, Pwablo (2021–present) — sustainable web agency.
+- Project Lead & Digital Advisor, BRUXEO (2022–2024) — supporting non-profits.
+- Co-founder & Software Engineer, MedC2 / The Medical Cloud Company (2019–2021) — ePRO
+  platforms and patient decision aids for cancer care; later merged with Comunicare.
 - Research & Teaching Assistant, UCLouvain Telecommunication Lab (2017–2019) — diabetes
   remote monitoring system (FEDER-funded).
 
@@ -49,8 +50,6 @@ services, non-profit digital transformation, and biomedical engineering.
 
 ## Published Research
 
-- "GHOSTLY+ Serious Game-Based Exercise for Upper Limb Rehabilitation After Stroke:
-  Feasibility Study" — JMIR Serious Games (2025). https://doi.org/10.2196/69400
 - "Empowerment of diabetic patients through mHealth technologies and education"
   — SIPAIM 2017. Cited 9 times.
 

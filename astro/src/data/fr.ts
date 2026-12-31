@@ -22,7 +22,7 @@ export const fr = {
     title: 'IT Business Analyst',
     subtitle: '& Software Engineer',
     description:
-      "J'aide les organisations à impact à traduire leurs besoins en solutions numériques pragmatiques. Ingénieur biomédical (UCLouvain) de formation, avec dix ans d'expérience dans le numérique, je me concentre sur l'analyse fonctionnelle, la discovery produit et le design de solution, avec un intérêt croissant pour l'IA responsable — et je reste hands-on quand c'est utile, pour prototyper une idée ou mener une solution jusqu'à la production.",
+      "J'aide les organisations à impact à traduire leurs besoins en solutions numériques pragmatiques. Ingénieur biomédical (UCLouvain) de formation, dans l'ICT depuis 2016, je me concentre sur l'analyse fonctionnelle, la discovery produit et le design de solution, avec un intérêt croissant pour l'IA responsable — et je reste hands-on quand c'est utile, pour prototyper une idée ou mener une solution jusqu'à la production.",
     location: 'Bruxelles, Belgique',
     links: [
       { label: 'LinkedIn', url: 'https://www.linkedin.com/in/guillaume-gustin/', icon: 'linkedin' as const, external: true },
@@ -42,7 +42,7 @@ export const fr = {
     title: 'Qui suis-je ?',
     contentHtml: `
       <p class="lead">
-      J'ai commencé par l'ingénierie biomédicale à l'UCLouvain, où le logiciel est devenu pour moi une manière de rendre les systèmes de santé plus utiles aux personnes. Depuis, j'ai construit des outils de suivi patient, cofondé la startup medtech MedC2, accompagné des associations dans leur transformation numérique et contribué à des plateformes pour le secteur public. Aujourd'hui chez Gate 16, je travaille sur des solutions GIS pour Bruxelles Mobilité et j'approfondis ma pratique de l'ingénierie IA responsable. En parallèle, je pilote Pwablo, un studio web durable pour les organisations à mission sociale.
+      J'ai commencé par l'ingénierie biomédicale à l'UCLouvain, où le logiciel est devenu pour moi une manière de rendre les systèmes de santé plus utiles aux personnes. Depuis, j'ai construit des outils de suivi patient, cofondé la startup medtech MedC2, accompagné des associations dans leur transformation numérique et contribué à des plateformes pour le secteur public. Aujourd'hui chez Gate-16, je travaille comme analyste métier et ingénieur logiciel, d'abord sur OSIRIS, la plateforme bruxelloise de coordination des chantiers, puis sur Metropolis, une plateforme de réservation en ligne de l'espace public. J'approfondis aussi ma pratique de l'ingénierie IA responsable. En parallèle, je pilote Pwablo, un studio web durable pour les organisations à mission sociale.
       </p>`,
     focusTitle: 'Mes domaines',
     focus: [
@@ -109,31 +109,31 @@ export const fr = {
     },
     items: [
       {
-        title: 'Analyste fonctionnel & ingénieur logiciel',
-        company: 'Gate 16 · Bruxelles Mobilité',
+        title: 'IT Business Analyst & Software Engineer',
+        company: 'Gate-16 · Bruxelles Mobilité',
         duration: 'Sep 2025 - Actuel',
         logo: 'bm',
       },
       {
-        title: 'Chargé de recherche en ingénierie logicielle',
+        title: 'Ingénieur logiciel & recherche',
         company: 'Vrije Universiteit Brussel · Ghostly+',
         duration: 'Mai 2025 - Sep 2025',
         logo: 'vub',
       },
       {
-        title: 'Fondateur & web designer',
+        title: 'Fondateur & consultant',
         company: 'Pwablo | Sustainable Web Agency',
         duration: 'Jan 2021 - Actuel',
         logo: 'pwablo',
       },
       {
-        title: 'Conseiller en transformation numérique',
+        title: 'Chef de projet & conseiller numérique',
         company: 'BRUXEO',
         duration: 'Nov 2022 - Oct 2024',
         logo: 'bruxeo',
       },
       {
-        title: 'Cofondateur & développeur principal',
+        title: 'Cofondateur & ingénieur logiciel',
         company: 'The Medical Cloud Company',
         duration: 'Fév 2019 - Jan 2021',
         logo: 'medc2',
@@ -170,7 +170,7 @@ export const fr = {
         organization: 'DRAGON Project Consortium',
         year: '2020',
         descriptionHtml:
-          "En tant que cofondateur de MedC2 (acquise par la suite par <a href='https://www.comunicare.be' target='_blank' rel='noopener'>Comunicare</a>), a contribué à la rédaction de la demande de subvention européenne DRAGON axée sur les applications d'IA pour la COVID-19. La candidature a permis d'obtenir 860 000 € de financement de la Commission européenne pour MedC2.",
+          "En tant que cofondateur de MedC2 (fusionnée par la suite avec <a href='https://www.comunicare.be' target='_blank' rel='noopener'>Comunicare</a>), a contribué à la rédaction de la demande de subvention européenne DRAGON axée sur les applications d'IA pour la COVID-19. La candidature a permis d'obtenir 860 000 € de financement de la Commission européenne pour MedC2.",
         link: {
           url: 'https://www.prnewswire.com/nl/persberichten/the-belgian-start-up-the-medical-cloud-company-medc2-supported-by-860-000-euros-from-the-european-commission-to-develop-tools-supporting-decision-making-for-citizens-and-doctors-in-the-covid-19-crisis-884780042.html',
           text: 'Communiqué de presse',

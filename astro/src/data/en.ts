@@ -19,7 +19,7 @@ export const en = {
     title: 'IT Business Analyst',
     subtitle: '& Software Engineer',
     description:
-      'I help mission-driven organisations translate their needs into pragmatic digital solutions. A biomedical engineer (UCLouvain) by training with 10 years in ICT, I focus on functional analysis, product discovery and solution design, with a growing emphasis on responsible AI — and stay hands-on when useful, whether to prototype an idea or carry a solution through to production.',
+      'I help mission-driven organisations translate their needs into pragmatic digital solutions. A biomedical engineer (UCLouvain) by training, in ICT since 2016, I focus on functional analysis, product discovery and solution design, with a growing emphasis on responsible AI — and stay hands-on when useful, whether to prototype an idea or carry a solution through to production.',
     location: 'Brussels, Belgium',
     links: [
       { label: 'LinkedIn', url: 'https://www.linkedin.com/in/guillaume-gustin/', icon: 'linkedin' as const, external: true },
@@ -39,7 +39,7 @@ export const en = {
     title: 'Who am I?',
     contentHtml: `
       <p class="lead">
-      I started in biomedical engineering at UCLouvain, where software first became a way to make health systems more useful to people. Since then, I have built patient-monitoring tools, co-founded the medtech startup MedC2, supported non-profits through digital transformation, and contributed to public-sector platforms. Today at Gate 16, I work on GIS solutions for Brussels Mobility and deepen my practice in responsible AI engineering. In parallel, I run Pwablo, a sustainable web studio for organisations with a social mission.
+      I started in biomedical engineering at UCLouvain, where software first became a way to make health systems more useful to people. Since then, I have built patient-monitoring tools, co-founded the medtech startup MedC2, supported non-profits through digital transformation, and contributed to public-sector platforms. Today at Gate-16, I work as an IT business analyst and software engineer, first on OSIRIS, the Brussels region's worksite-coordination platform, then on Metropolis, an online permit-booking platform for public space. I also deepen my practice in responsible AI engineering. In parallel, I run Pwablo, a sustainable web studio for organisations with a social mission.
       </p>`,
     focusTitle: 'Where I focus',
     focus: [
@@ -106,8 +106,8 @@ export const en = {
     },
     items: [
       {
-        title: 'Functional Analyst & Software Engineer',
-        company: 'Gate 16 · Brussels Mobility',
+        title: 'IT Business Analyst & Software Engineer',
+        company: 'Gate-16 · Brussels Mobility',
         duration: 'Sep 2025 - Current',
         logo: 'bm',
       },
@@ -118,19 +118,19 @@ export const en = {
         logo: 'vub',
       },
       {
-        title: 'Founder & Web Designer',
+        title: 'Founder & Consultant',
         company: 'Pwablo | Sustainable Web Agency',
         duration: 'Jan 2021 - Current',
         logo: 'pwablo',
       },
       {
-        title: 'Digital Transformation Advisor',
+        title: 'Project Lead & Digital Advisor',
         company: 'BRUXEO',
         duration: 'Nov 2022 - Oct 2024',
         logo: 'bruxeo',
       },
       {
-        title: 'Co-founder & Lead developer',
+        title: 'Co-founder & Software Engineer',
         company: 'The Medical Cloud Company',
         duration: 'Feb 2019 - Jan 2021',
         logo: 'medc2',
@@ -167,7 +167,7 @@ export const en = {
         organization: 'DRAGON Project Consortium',
         year: '2020',
         descriptionHtml:
-          "As co-founder of MedC2 (later acquired by <a href='https://www.comunicare.be' target='_blank' rel='noopener'>Comunicare</a>), contributed to writing the DRAGON European grant application focused on AI applications for COVID-19. The application successfully secured €860,000 in funding from the European Commission for MedC2.",
+          "As co-founder of MedC2 (later merged with <a href='https://www.comunicare.be' target='_blank' rel='noopener'>Comunicare</a>), contributed to writing the DRAGON European grant application focused on AI applications for COVID-19. The application successfully secured €860,000 in funding from the European Commission for MedC2.",
         link: {
           url: 'https://www.prnewswire.com/nl/persberichten/the-belgian-start-up-the-medical-cloud-company-medc2-supported-by-860-000-euros-from-the-european-commission-to-develop-tools-supporting-decision-making-for-citizens-and-doctors-in-the-covid-19-crisis-884780042.html',
           text: 'Press release',
