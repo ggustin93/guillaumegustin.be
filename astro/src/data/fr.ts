@@ -61,9 +61,9 @@ export const fr = {
     title: 'Formation',
     items: [
       {
-        school: 'MIT Global Startup Labs',
+        school: 'Global Startup Labs',
         year: '2018',
-        degree: 'Certificat en Entrepreneuriat et Innovation',
+        degree: "Bootcamp du MIT à l'UCLouvain (6 semaines)",
       },
       {
         school: 'Catholic University of Louvain',
@@ -216,7 +216,7 @@ export const fr = {
           'Cloud Storage',
         ],
         descriptionHtml:
-          "Plateforme de résultats rapportés par les patients (ePRO) développée pour l'essai clinique ImmunoSABR. Cette PWA mobile-first permettait aux patients de signaler leurs symptômes entre deux visites, offrait aux cliniciens un tableau de bord sécurisé et générait des rapports PDF pour les équipes de soins, avec authentification, notifications et flux de données adaptés au contexte médical.",
+          "Plateforme de résultats rapportés par les patients (ePRO) développée pour l'essai clinique ImmunoSABR. Cette PWA mobile-first permettait aux patients de signaler leurs symptômes entre deux visites, offrait aux cliniciens un tableau de bord sécurisé et générait des rapports PDF pour les équipes de soins, avec authentification et notifications.",
         image: 'immuno',
         isEven: false,
         featured: true,

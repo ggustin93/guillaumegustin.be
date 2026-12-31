@@ -58,9 +58,9 @@ export const en = {
     title: 'Education',
     items: [
       {
-        school: 'MIT Global Startup Labs',
+        school: 'Global Startup Labs',
         year: '2018',
-        degree: 'Entrepreneurship & Innovation Certificate',
+        degree: '6-week MIT bootcamp at UCLouvain',
       },
       {
         school: 'Catholic University of Louvain',
@@ -167,7 +167,7 @@ export const en = {
         organization: 'DRAGON Project Consortium',
         year: '2020',
         descriptionHtml:
-          "As co-founder of MedC2 (later merged with <a href='https://www.comunicare.be' target='_blank' rel='noopener'>Comunicare</a>), contributed to writing the DRAGON European grant application focused on AI applications for COVID-19. The application successfully secured €860,000 in funding from the European Commission for MedC2.",
+          "As co-founder of MedC2 (later merged with <a href='https://www.comunicare.be' target='_blank' rel='noopener'>Comunicare</a>), contributed to writing the DRAGON European grant application focused on AI applications for COVID-19. The application secured €860,000 in funding from the European Commission for MedC2.",
         link: {
           url: 'https://www.prnewswire.com/nl/persberichten/the-belgian-start-up-the-medical-cloud-company-medc2-supported-by-860-000-euros-from-the-european-commission-to-develop-tools-supporting-decision-making-for-citizens-and-doctors-in-the-covid-19-crisis-884780042.html',
           text: 'Press release',
@@ -213,7 +213,7 @@ export const en = {
           'Cloud Storage',
         ],
         descriptionHtml:
-          'An electronic patient-reported outcomes (ePRO) platform developed for the ImmunoSABR clinical trial. The mobile-first PWA helped patients report symptoms between visits, gave clinicians a secure dashboard, and generated PDF reports for care teams, with authentication, notifications, and healthcare-grade data flows.',
+          'An electronic patient-reported outcomes (ePRO) platform developed for the ImmunoSABR clinical trial. The mobile-first PWA helped patients report symptoms between visits, gave clinicians a secure dashboard, and generated PDF reports for care teams, with authentication and notifications.',
         image: 'immuno',
         isEven: false,
         featured: true,
