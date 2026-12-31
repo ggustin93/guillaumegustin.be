@@ -17,9 +17,8 @@ He runs Pwablo (https://pwablo.be), a sustainable web studio.
 
 ## Current role
 
-- IT Business Analyst & Software Engineer at Gate-16 (September 2025–present) — first on
-  OSIRIS, the Brussels region's worksite-coordination platform, then on Metropolis, an
-  online permit-booking platform for public space; also deepening responsible AI engineering.
+- IT Business Analyst & Software Engineer at Gate-16 (September 2025–present): OSIRIS specs, OsiView, Metropolis, Argos (URCET).
+- AI: set up an off-the-shelf document assistant; prototyped a multi-agent RAG assistant, retrieval evaluated (MRR, nDCG).
 
 ## Background
 

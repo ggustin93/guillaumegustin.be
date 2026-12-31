@@ -42,7 +42,10 @@ export const fr = {
     title: 'Qui suis-je ?',
     contentHtml: `
       <p class="lead">
-      J'ai commencé par l'ingénierie biomédicale à l'UCLouvain, où le logiciel est devenu pour moi une manière de rendre les systèmes de santé plus utiles aux personnes. Depuis, j'ai construit des outils de suivi patient, cofondé la startup medtech MedC2, accompagné des associations dans leur transformation numérique et contribué à des plateformes pour le secteur public. Aujourd'hui chez Gate-16, je travaille comme analyste métier et ingénieur logiciel, d'abord sur OSIRIS, la plateforme bruxelloise de coordination des chantiers, puis sur Metropolis, une plateforme de réservation en ligne de l'espace public. J'approfondis aussi ma pratique de l'ingénierie IA responsable. En parallèle, je pilote Pwablo, un studio web durable pour les organisations à mission sociale.
+      J'ai commencé par l'ingénierie biomédicale à l'UCLouvain, où le logiciel est devenu pour moi une manière de rendre les systèmes de santé plus utiles aux personnes. Depuis, j'ai construit des outils de suivi patient, cofondé la startup medtech MedC2, accompagné des associations dans leur transformation numérique et contribué à des plateformes pour le secteur public. Chez Gate-16, j'ai traduit les besoins des utilisateurs d'OSIRIS, la plateforme régionale des chantiers, en spécifications et développé OsiView, utilisé chaque semaine par la commission bruxelloise de coordination des chantiers. Je travaille aussi sur Metropolis, une plateforme de réservation en ligne de l'espace public, et sur Argos, la plateforme de gestion de la micromobilité partagée utilisée par l'unité de contrôle de Bruxelles-Mobilité (URCET).
+      </p>
+      <p class="lead mt-4">
+      Côté IA, j'ai mis en place pour l'équipe un assistant documentaire prêt à l'emploi. J'ai aussi prototypé un assistant sur mesure (RAG multi-agent) qui répond sur les règles et les données de chantier en citant ses sources, et évalué sa recherche documentaire sur un jeu de test (MRR, nDCG). En parallèle, je pilote Pwablo, un studio web durable pour les organisations à mission sociale.
       </p>`,
     focusTitle: 'Mes domaines',
     focus: [

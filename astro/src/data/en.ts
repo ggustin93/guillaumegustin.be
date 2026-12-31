@@ -39,7 +39,10 @@ export const en = {
     title: 'Who am I?',
     contentHtml: `
       <p class="lead">
-      I started in biomedical engineering at UCLouvain, where software first became a way to make health systems more useful to people. Since then, I have built patient-monitoring tools, co-founded the medtech startup MedC2, supported non-profits through digital transformation, and contributed to public-sector platforms. Today at Gate-16, I work as an IT business analyst and software engineer, first on OSIRIS, the Brussels region's worksite-coordination platform, then on Metropolis, an online permit-booking platform for public space. I also deepen my practice in responsible AI engineering. In parallel, I run Pwablo, a sustainable web studio for organisations with a social mission.
+      I started in biomedical engineering at UCLouvain, where software first became a way to make health systems more useful to people. Since then, I have built patient-monitoring tools, co-founded the medtech startup MedC2, supported non-profits through digital transformation, and contributed to public-sector platforms. At Gate-16, I translated the needs of OSIRIS users (the region's worksite platform) into specifications and built OsiView, a tool used every week by Brussels' worksite coordination commission. I also work on Metropolis, an online permit-booking platform for public space, and on Argos, the shared-micromobility management platform used by Bruxelles-Mobilité's control unit (URCET).
+      </p>
+      <p class="lead mt-4">
+      On the AI side, I set up an off-the-shelf document assistant for the team. I also prototyped a custom assistant (multi-agent RAG) that answers questions on worksite rules and data, citing its sources, and evaluated its document retrieval on a test set (MRR, nDCG). In parallel, I run Pwablo, a sustainable web studio for organisations with a social mission.
       </p>`,
     focusTitle: 'Where I focus',
     focus: [
